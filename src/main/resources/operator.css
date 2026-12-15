@@ -1,0 +1,28 @@
+.root { -fx-font-family: "Segoe UI"; -fx-font-size: 11px; -fx-background-color: #fafbfc; -fx-text-fill: #202b36; }
+.page-title { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #17212b; }
+.form-title { -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 0 0 5 0; }
+.field-label { -fx-font-weight: bold; }
+.text-field, .combo-box { -fx-pref-height: 27px; -fx-background-color: white; -fx-border-color: #cbd2d9; -fx-border-radius: 2; -fx-background-radius: 2; }
+.text-field { -fx-padding: 4 7; }
+.combo-box { -fx-background-color: linear-gradient(white, #e8ebee); }
+.button { -fx-pref-height: 29px; -fx-background-radius: 2; -fx-border-radius: 2; -fx-padding: 5 12; -fx-font-weight: bold; -fx-cursor: hand; }
+.deposit-button { -fx-background-color: #64748b; -fx-text-fill: white; }
+.pay-button { -fx-background-color: #2e5e94; -fx-text-fill: white; }
+.register-button { -fx-background-color: #29865e; -fx-text-fill: white; -fx-pref-height: 36px; }
+.button:hover { -fx-opacity: 0.9; }
+.registration-form, .form-scroll > .viewport { -fx-background-color: #f0f4f8; }
+.form-scroll { -fx-background-color: #f0f4f8; -fx-border-color: #d3dbe3; -fx-border-width: 1; }
+.statistics { -fx-background-color: #e3e9f0; -fx-border-color: #cbd5df; -fx-font-weight: bold; }
+.text-area { -fx-font-family: "Segoe UI"; -fx-font-size: 11px; -fx-background-color: white; -fx-border-color: #cbd2d9; -fx-background-radius: 0; }
+.text-area .content { -fx-background-color: white; }
+.table-view { -fx-background-color: white; -fx-border-color: #d5dbe1; -fx-padding: 0; }
+.table-view:focused { -fx-background-insets: 0; }
+.table-view .column-header-background { -fx-background-color: linear-gradient(#f9fafb, #e4e6e9); }
+.table-view .column-header, .table-view .filler { -fx-background-color: transparent; -fx-border-color: #d4d8dd; -fx-border-width: 0 1 1 0; -fx-size: 27px; }
+.table-view .column-header .label { -fx-font-size: 10px; -fx-font-weight: bold; -fx-alignment: CENTER; }
+.table-row-cell { -fx-background-color: white; -fx-cell-size: 26px; }
+.table-row-cell:odd { -fx-background-color: #f7f7f8; }
+.table-cell { -fx-border-color: #eceef1; -fx-border-width: 0 1 1 0; -fx-padding: 5 6; }
+.table-row-cell:selected { -fx-background-color: #e5eef8; -fx-table-cell-border-color: #d9e3ef; }
+.table-row-cell:selected .table-cell { -fx-text-fill: #202b36; }
+.check-box { -fx-font-size: 11px; }

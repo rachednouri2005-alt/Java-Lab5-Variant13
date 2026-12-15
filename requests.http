@@ -1,0 +1,67 @@
+@baseUrl = http://localhost:8080
+@email = lab5.test20261209145647@example.com
+
+### 1. Register a subscription — expect 201 Created
+POST {{baseUrl}}/api/subscriptions
+Content-Type: application/json
+
+{
+  "email": "{{email}}",
+  "phone": "+79991234567",
+  "ownerName": "Test Client",
+  "type": "USER",
+  "planName": "Premium",
+  "basePrice": 1500,
+  "licensesCount": 1,
+  "options": []
+}
+
+### 2. List subscriptions — expect 200 OK and the new subscription
+GET {{baseUrl}}/api/subscriptions
+
+### 3. List VIP subscriptions — expect 200 OK and the 1500 subscription
+GET {{baseUrl}}/api/subscriptions/vip?min=1000
+
+### Deposit before payment — expect 200 OK
+POST {{baseUrl}}/api/billing/deposit
+Content-Type: application/json
+
+{
+  "email": "{{email}}",
+  "amount": 1500
+}
+
+### 4. Pay for the registered subscription — expect 200 OK
+POST {{baseUrl}}/api/billing/pay
+Content-Type: application/json
+
+{
+  "email": "{{email}}"
+}
+
+### 5. Try to pay for a missing subscription — expect 404 Not Found
+POST {{baseUrl}}/api/billing/pay
+Content-Type: application/json
+
+{
+  "email": "lab5.missing13@example.com"
+}
+
+### 6. Send an invalid VIP threshold — expect 400 Bad Request
+GET {{baseUrl}}/api/subscriptions/vip?min=abc
+### Register a corporate subscription — expect 201 Created
+POST {{baseUrl}}/api/subscriptions
+Content-Type: application/json
+
+{
+  "email": "lab5.corporate20261209145647@example.com",
+  "phone": "+79991234568",
+  "ownerName": "Corporate Test Client",
+  "type": "CORPORATE",
+  "planName": "Business",
+  "basePrice": 2000,
+  "licensesCount": 3,
+  "options": []
+}
+
+
